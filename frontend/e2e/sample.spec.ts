@@ -1,0 +1,30 @@
+import {test,expect} from '@playwright/test';
+test('sample-only demo supports reports, repeat imports and reset without a backend',async({page})=>{
+  const apiRequests:string[]=[];page.on('request',r=>{if(new URL(r.url()).pathname.startsWith('/api/'))apiRequests.push(r.url());});
+  await page.goto('/');await expect(page.getByRole('heading',{name:'Your portfolio, at a glance.'})).toBeVisible();
+  await page.getByRole('button',{name:'Try sample import'}).click();
+  await expect(page.getByText('This demo accepts synthetic data only.',{exact:false})).toBeVisible();
+  await expect(page.locator('input[type=file]')).toHaveCount(0);
+  await page.getByRole('button',{name:'Import sample statement'}).click();
+  await expect(page.getByText('Statement imported: 0 new transactions, 22 already recorded.')).toBeVisible();
+  await page.getByRole('button',{name:'Capital gains',exact:true}).click();
+  await page.getByRole('combobox',{name:/Tax category/}).first().selectOption('EQUITY_STT');
+  await expect(page.getByText('LONG TERM · 12.5%').first()).toBeVisible();
+  const downloading=page.waitForEvent('download');await page.getByRole('button',{name:'Download CSV'}).click();
+  expect((await downloading).suggestedFilename()).toMatch(/sample-capital-gains/);
+  await page.getByRole('button',{name:'Plan comparison',exact:true}).click();
+  await expect(page.getByText('MEASURED FROM NAV HISTORY')).toBeVisible();
+  await page.getByRole('slider').fill('20');await expect(page.getByText('Potential difference over 20 years')).toBeVisible();
+  await page.getByRole('button',{name:'Settings',exact:true}).click();await page.getByRole('button',{name:'Reset sample workspace'}).click();
+  await page.getByRole('button',{name:'Overview',exact:true}).click();await expect(page.getByRole('button',{name:'Explore a sample portfolio'})).toBeVisible();
+  await page.getByRole('button',{name:'Explore a sample portfolio'}).click();await expect(page.getByText('Your portfolio over time')).toBeVisible();
+  expect(apiRequests).toEqual([]);await page.screenshot({path:'test-results/sample-dashboard.png',fullPage:true});
+});
+test('mobile sample dashboard fits and navigation works',async({page})=>{
+  await page.setViewportSize({width:390,height:844});await page.goto('/');
+  await expect(page.getByRole('heading',{name:'Your portfolio, at a glance.'})).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await page.getByRole('button',{name:'Toggle navigation'}).click();await page.getByRole('button',{name:'Capital gains',exact:true}).click();
+  await expect(page.getByRole('heading',{name:'Redemption details'})).toBeVisible();
+  await page.screenshot({path:'test-results/mobile-report.png',fullPage:true});
+});

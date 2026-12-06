@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:folio_demo;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1;DEFAULT_NULL_ORDERING=HIGH
+    username: sa
+    password: ''
+    hikari:
+      maximum-pool-size: 4
+app:
+  sample-only: true
+  ephemeral: true
+  secure-cookies: ${SECURE_COOKIES:true}
+  nav:
+    enabled: false
+server:
+  tomcat:
+    threads:
+      max: 30
+      min-spare: 2

@@ -1,0 +1,43 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/mfanalyzer}
+    username: ${DB_USER:mfanalyzer}
+    password: ${DB_PASSWORD}
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 21MB
+      file-size-threshold: 21MB
+  jackson:
+    generator:
+      write-bigdecimal-as-plain: true
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+  error:
+    include-message: never
+    include-stacktrace: never
+  tomcat:
+    max-swallow-size: 21MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+app:
+  sample-only: ${SAMPLE_ONLY:false}
+  secure-cookies: ${SECURE_COOKIES:true}
+  nav:
+    enabled: ${NAV_ENABLED:true}
+    cron: '0 30 22 * * MON-SAT'
+    url: https://portal.amfiindia.com/spages/NAVAll.txt
+springdoc:
+  swagger-ui:
+    path: /api/docs
+logging:
+  level:
+    org.springframework: INFO
+    org.apache.pdfbox: ERROR

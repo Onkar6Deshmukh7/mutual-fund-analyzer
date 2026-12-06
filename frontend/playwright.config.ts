@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({testDir:'./e2e',testMatch:process.env.HOSTED_ONLY?'**/hosted.spec.ts':process.env.SAMPLE_ONLY?'**/sample.spec.ts':'**/workflow.spec.ts',timeout:60000,workers:1,use:{baseURL:process.env.APP_URL??'http://127.0.0.1:8080',headless:true,trace:'retain-on-failure',launchOptions:process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}},reporter:'list'});

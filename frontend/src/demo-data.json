@@ -1,0 +1,395 @@
+{
+  "snapshot": {
+    "holdings": [
+      {
+        "scheme": "INF000000001",
+        "name": "Sample Nifty 50 Index Fund — Regular Growth",
+        "plan": "REGULAR",
+        "option": "GROWTH",
+        "units": 550,
+        "cost": 62380,
+        "value": 70840,
+        "nav": 128.8,
+        "navDate": "2026-12-05",
+        "stale": false,
+        "xirr": {
+          "rate": 0.15152648296840543,
+          "reason": ""
+        }
+      },
+      {
+        "scheme": "INF000000002",
+        "name": "Sample Flexi Cap Fund — Direct Growth",
+        "plan": "DIRECT",
+        "option": "GROWTH",
+        "units": 560,
+        "cost": 62048,
+        "value": 72128,
+        "nav": 128.8,
+        "navDate": "2026-12-05",
+        "stale": false,
+        "xirr": {
+          "rate": 0.12974297738377846,
+          "reason": ""
+        }
+      },
+      {
+        "scheme": "INF000000003",
+        "name": "Sample Short Duration Fund — Direct Growth",
+        "plan": "DIRECT",
+        "option": "GROWTH",
+        "units": 420,
+        "cost": 43701,
+        "value": 46536,
+        "nav": 110.8,
+        "navDate": "2026-12-05",
+        "stale": false,
+        "xirr": {
+          "rate": 0.051799015338156465,
+          "reason": ""
+        }
+      }
+    ],
+    "value": 189504,
+    "cost": 168129,
+    "realizedGain": 5820,
+    "xirr": {
+      "rate": 0.11998632463534188,
+      "reason": ""
+    },
+    "history": [
+      {
+        "date": "2024-12-05",
+        "value": 24000,
+        "netInvested": 24000
+      },
+      {
+        "date": "2025-01-05",
+        "value": 24243,
+        "netInvested": 24000
+      },
+      {
+        "date": "2025-02-05",
+        "value": 24486,
+        "netInvested": 24000
+      },
+      {
+        "date": "2025-03-05",
+        "value": 49458,
+        "netInvested": 48729
+      },
+      {
+        "date": "2025-04-05",
+        "value": 49944,
+        "netInvested": 48729
+      },
+      {
+        "date": "2025-05-05",
+        "value": 50430,
+        "netInvested": 48729
+      },
+      {
+        "date": "2025-06-05",
+        "value": 76374,
+        "netInvested": 74187
+      },
+      {
+        "date": "2025-07-05",
+        "value": 77103,
+        "netInvested": 74187
+      },
+      {
+        "date": "2025-08-05",
+        "value": 77832,
+        "netInvested": 74187
+      },
+      {
+        "date": "2025-09-05",
+        "value": 104748,
+        "netInvested": 100374
+      },
+      {
+        "date": "2025-10-05",
+        "value": 105720,
+        "netInvested": 100374
+      },
+      {
+        "date": "2025-11-05",
+        "value": 106692,
+        "netInvested": 100374
+      },
+      {
+        "date": "2025-12-05",
+        "value": 134580,
+        "netInvested": 127290
+      },
+      {
+        "date": "2026-01-05",
+        "value": 135795,
+        "netInvested": 127290
+      },
+      {
+        "date": "2026-02-05",
+        "value": 137010,
+        "netInvested": 127290
+      },
+      {
+        "date": "2026-03-05",
+        "value": 165870,
+        "netInvested": 154935
+      },
+      {
+        "date": "2026-04-05",
+        "value": 167328,
+        "netInvested": 154935
+      },
+      {
+        "date": "2026-05-05",
+        "value": 168786,
+        "netInvested": 154935
+      },
+      {
+        "date": "2026-06-05",
+        "value": 198618,
+        "netInvested": 183309
+      },
+      {
+        "date": "2026-07-05",
+        "value": 200319,
+        "netInvested": 183309
+      },
+      {
+        "date": "2026-08-05",
+        "value": 202020,
+        "netInvested": 183309
+      },
+      {
+        "date": "2026-09-05",
+        "value": 203721,
+        "netInvested": 183309
+      },
+      {
+        "date": "2026-10-05",
+        "value": 186462,
+        "netInvested": 162309
+      },
+      {
+        "date": "2026-11-05",
+        "value": 187983,
+        "netInvested": 162309
+      },
+      {
+        "date": "2026-12-05",
+        "value": 189504,
+        "netInvested": 162309
+      }
+    ],
+    "years": [
+      2026
+    ],
+    "warnings": [],
+    "demo": true
+  },
+  "imports": [
+    {
+      "id": "0c26c0f1-7d99-4a18-b74a-444da7952b69",
+      "uploaded_at": "2026-12-05T17:21:47.789276+05:30",
+      "source": "DEMO",
+      "period_start": "2024-12-05",
+      "period_end": "2026-10-05",
+      "transaction_count": 22,
+      "added_count": 22,
+      "duplicate_count": 0
+    }
+  ],
+  "reports": {
+    "2026": {
+      "year": 2026,
+      "gain": 5820,
+      "rows": [
+        {
+          "folio": "SAMPLE-0",
+          "scheme": "INF000000001",
+          "name": "Sample Nifty 50 Index Fund — Regular Growth",
+          "boughtOn": "2024-12-05",
+          "soldOn": "2026-10-05",
+          "units": 100,
+          "proceeds": 14000,
+          "cost": 10000,
+          "gain": 4000,
+          "asset": "UNKNOWN",
+          "tax": {
+            "term": "NEEDS_REVIEW",
+            "indicativeRate": null,
+            "review": "Confirm asset classification and applicable tax rules"
+          }
+        },
+        {
+          "folio": "SAMPLE-0",
+          "scheme": "INF000000001",
+          "name": "Sample Nifty 50 Index Fund — Regular Growth",
+          "boughtOn": "2025-03-05",
+          "soldOn": "2026-10-05",
+          "units": 50,
+          "proceeds": 7000,
+          "cost": 5180,
+          "gain": 1820,
+          "asset": "UNKNOWN",
+          "tax": {
+            "term": "NEEDS_REVIEW",
+            "indicativeRate": null,
+            "review": "Confirm asset classification and applicable tax rules"
+          }
+        }
+      ],
+      "notice": "Indicative classification only. Not tax advice. Tax liability requires STT verification, exemptions, losses, surcharge, cess and all investments outside this app.",
+      "source": "https://www.incometaxindia.gov.in/w/capital-gain"
+    }
+  },
+  "comparisons": {
+    "INF000000001": {
+      "projectedDifference": 10469.10168054941,
+      "method": "MEASURED",
+      "historyDays": 730,
+      "valueAvailable": true,
+      "explanation": "Annualized relative NAV growth over common dates; not a commission invoice or future-return forecast.",
+      "twin": "INF000000004",
+      "annualGap": 0.013878844122416023,
+      "years": 10
+    }
+  },
+  "reportVariants": {
+    "EQUITY_STT": {
+      "2026": {
+        "year": 2026,
+        "gain": 5820,
+        "rows": [
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2024-12-05",
+            "soldOn": "2026-10-05",
+            "units": 100,
+            "proceeds": 14000,
+            "cost": 10000,
+            "gain": 4000,
+            "asset": "EQUITY_STT",
+            "tax": {
+              "term": "LONG_TERM",
+              "indicativeRate": 0.125,
+              "review": "Indicative rate before exemptions, loss set-off, surcharge and cess"
+            }
+          },
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2025-03-05",
+            "soldOn": "2026-10-05",
+            "units": 50,
+            "proceeds": 7000,
+            "cost": 5180,
+            "gain": 1820,
+            "asset": "EQUITY_STT",
+            "tax": {
+              "term": "LONG_TERM",
+              "indicativeRate": 0.125,
+              "review": "Indicative rate before exemptions, loss set-off, surcharge and cess"
+            }
+          }
+        ],
+        "notice": "Indicative classification only. Not tax advice. Tax liability requires STT verification, exemptions, losses, surcharge, cess and all investments outside this app.",
+        "source": "https://www.incometaxindia.gov.in/w/capital-gain"
+      }
+    },
+    "SPECIFIED_DEBT": {
+      "2026": {
+        "year": 2026,
+        "gain": 5820,
+        "rows": [
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2024-12-05",
+            "soldOn": "2026-10-05",
+            "units": 100,
+            "proceeds": 14000,
+            "cost": 10000,
+            "gain": 4000,
+            "asset": "SPECIFIED_DEBT",
+            "tax": {
+              "term": "SHORT_TERM",
+              "indicativeRate": null,
+              "review": "Specified-fund qualification must be verified for the applicable year; slab rate applies"
+            }
+          },
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2025-03-05",
+            "soldOn": "2026-10-05",
+            "units": 50,
+            "proceeds": 7000,
+            "cost": 5180,
+            "gain": 1820,
+            "asset": "SPECIFIED_DEBT",
+            "tax": {
+              "term": "SHORT_TERM",
+              "indicativeRate": null,
+              "review": "Specified-fund qualification must be verified for the applicable year; slab rate applies"
+            }
+          }
+        ],
+        "notice": "Indicative classification only. Not tax advice. Tax liability requires STT verification, exemptions, losses, surcharge, cess and all investments outside this app.",
+        "source": "https://www.incometaxindia.gov.in/w/capital-gain"
+      }
+    },
+    "OTHER_UNLISTED": {
+      "2026": {
+        "year": 2026,
+        "gain": 5820,
+        "rows": [
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2024-12-05",
+            "soldOn": "2026-10-05",
+            "units": 100,
+            "proceeds": 14000,
+            "cost": 10000,
+            "gain": 4000,
+            "asset": "OTHER_UNLISTED",
+            "tax": {
+              "term": "SHORT_TERM",
+              "indicativeRate": null,
+              "review": "Indicative rate before exemptions, loss set-off, surcharge and cess"
+            }
+          },
+          {
+            "folio": "SAMPLE-0",
+            "scheme": "INF000000001",
+            "name": "Sample Nifty 50 Index Fund — Regular Growth",
+            "boughtOn": "2025-03-05",
+            "soldOn": "2026-10-05",
+            "units": 50,
+            "proceeds": 7000,
+            "cost": 5180,
+            "gain": 1820,
+            "asset": "OTHER_UNLISTED",
+            "tax": {
+              "term": "SHORT_TERM",
+              "indicativeRate": null,
+              "review": "Indicative rate before exemptions, loss set-off, surcharge and cess"
+            }
+          }
+        ],
+        "notice": "Indicative classification only. Not tax advice. Tax liability requires STT verification, exemptions, losses, surcharge, cess and all investments outside this app.",
+        "source": "https://www.incometaxindia.gov.in/w/capital-gain"
+      }
+    }
+  }
+}

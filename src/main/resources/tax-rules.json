@@ -1,0 +1,9 @@
+{
+  "reviewedOn": "2026-12-05",
+  "source": "https://www.incometaxindia.gov.in/w/capital-gain",
+  "notice": "Indicative classification only. Not tax advice. Tax liability requires STT verification, exemptions, losses, surcharge, cess and all investments outside this app.",
+  "rules": [
+    {"from":"2018-04-01","through":"2024-07-22","equityMonths":12,"otherMonths":36,"equityShortRate":0.15,"equityLongRate":0.10,"otherLongRate":0.20,"indexation":true},
+    {"from":"2024-07-23","through":"2027-03-31","equityMonths":12,"otherMonths":24,"equityShortRate":0.20,"equityLongRate":0.125,"otherLongRate":0.125,"indexation":false}
+  ]
+}

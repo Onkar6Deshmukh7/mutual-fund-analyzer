@@ -1,0 +1,10 @@
+services:
+  demo:
+    build: .
+    ports:
+      - '127.0.0.1:18080:8080'
+    mem_limit: 512m
+    environment:
+      SPRING_PROFILES_ACTIVE: hosted-demo
+      SECURE_COOKIES: 'false'
+      DEBUG: 'false'
