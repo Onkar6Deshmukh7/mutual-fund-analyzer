@@ -1,4 +1,7 @@
-import {test,expect} from '@playwright/test';
+import {test,expect as baseExpect} from '@playwright/test';
+
+test.setTimeout(180000);
+const expect=baseExpect.configure({timeout:30000});
 
 test('container demo uses real accounts, sample imports, reports and deletion',async({page})=>{
   await page.goto('/');

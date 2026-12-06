@@ -40,7 +40,7 @@ Compose exposes only loopback port 8080. PostgreSQL is not exposed to the host. 
 
 Render terminates HTTPS; forwarded headers and secure cookies are enabled in the hosted profile. `/actuator/health` is the health endpoint. Render supplies `PORT`. The container runs as a non-root user and sizes its Java heap to 60% of its memory limit.
 
-Free services sleep after 15 minutes without traffic; the first visit afterward can take about a minute. Open the link before an interview and recreate the sample workspace if needed. See [Render free-service limits](https://render.com/docs/free). Deployment is prepared locally; a Render URL has not yet been provisioned.
+Free services sleep after 15 minutes without traffic; the first visit afterward can take about a minute. Open the link before an interview and recreate the sample workspace if needed. See [Render free-service limits](https://render.com/docs/free). Live demo: https://folio-container-demo.onrender.com . The hosted browser workflow passed on 6 December 2026, including registration, duplicate sample imports, CSV export, comparison, mobile layout and account deletion.
 
 To run the same disposable profile locally:
 
@@ -68,7 +68,7 @@ Persistence uses Spring JDBC with explicit transactions rather than JPA. Financi
 
 ## Verify
 
-Latest local verification: 28 Java/H2 tests, 7 PostgreSQL integration tests, 3 frontend tests, 3 full-application browser tests, and 2 sample-only browser tests passed. The production frontend build and executable JAR build succeeded. The multi-stage Docker image built successfully. Its hosted-demo profile passed a browser workflow covering registration, duplicate imports, session persistence, CSV export, comparison, mobile layout and deletion under a 512 MiB container limit; observed memory use was about 198 MiB. Docker health checks passed. The sample-only Sites deployment succeeded on 6 December 2026 with owner-only access: https://folio-mutual-fund-sample.artisticnutmeg256.chatgpt.site . The Java/PostgreSQL backend remains local.
+Latest local verification: 28 Java/H2 tests, 7 PostgreSQL integration tests, 3 frontend tests, 3 full-application browser tests, and 2 sample-only browser tests passed. The production frontend build and executable JAR build succeeded. The multi-stage Docker image built successfully. Its hosted-demo profile passed a browser workflow covering registration, duplicate imports, session persistence, CSV export, comparison, mobile layout and deletion under a 512 MiB container limit; observed memory use was about 198 MiB. Docker health checks passed. The sample-only Sites deployment succeeded on 6 December 2026 with owner-only access: https://folio-mutual-fund-sample.artisticnutmeg256.chatgpt.site . The Java backend is also hosted on Render with disposable H2 storage for the sample demo; PostgreSQL remains available through local Docker Compose.
 
 ```powershell
 .\gradlew.bat test          # Engine and integration tests using H2
